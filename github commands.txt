@@ -1,8 +1,9 @@
-cd "F:\Learning\Striver DSA"
+cd "F:\Learning\Striver DSA in c++"
 git status
-git add *.c++
+git add .
 git commit -m "DSA practice update"
 git push origin main
+
 
 cd "F:\Learning\Python"
 git status
