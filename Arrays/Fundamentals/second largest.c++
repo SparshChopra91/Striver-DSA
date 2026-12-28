@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int solve(int arr[] , int size);
+int main() {
+    int array[] = {
+        12, 45, 7, 23, 89, 34, 56, 11, 90, 2,
+        67, 43, 21, 78, 5, 99, 32, 15, 64, 8,
+        45, 0, -12, 33, 76, 99, -5, 18, 0, 42
+    };
+    int size = sizeof(array) / sizeof(array[0]);
+    int num = solve(array , size);
+
+    return 0;
+}
+int solve(int arr[] , int size){
+    
+}
